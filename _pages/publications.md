@@ -36,7 +36,7 @@ author_profile: true
 
 77.Chen, J., Zeng, W., & **Mou, Y.*** (2026 Online First). Apolitical referee or geopolitical actor? How artificial intelligence’s national-origin labels shape credibility in politicized science communication. _Public Understanding of Science._ https://journals.sagepub.com/eprint/PJKCFRDFKCWHANT2EMYD/full
 
-76.Liu, Z., Ni,Y., & **Mou, Y.*** (Accepted). Experiencing Flooding Through My Own Eyes: The Use of Face-Swapping Technology in Shaping Causal Attributions and Climate Change Beliefs. Emerging Media: Technology, Industry and Society. 
+76.Liu, Z., Ni,Y., & **Mou, Y.*** (Accepted). Experiencing Flooding Through My Own Eyes: The Use of Face-Swapping Technology in Shaping Causal Attributions and Climate Change Beliefs. Emerging Media: Technology, Industry and Society. https://journals.sagepub.com/eprint/K2JVFV6STD836FXG5MXY/full
 
 75.Chen, J., Dai, F., & **Mou, Y.*** (2026 Online First). AI Claims Authority: How Source and Corrective Strategy Shape Perceived Credibility in Combating Misinformation. Journal of Broadcasting & Electronic Media. https://www.tandfonline.com/eprint/C9IKKTH4TUHPIRJTVAZV/full?target=10.1080/08838151.2026.2674221 
 
