@@ -34,6 +34,18 @@ author_profile: true
 
 **Peer-reviewed Journal Articles**
 
+77. Chen, J., Zeng, W., & **Mou, Y.*** (2026 Online First). Apolitical referee or geopolitical actor? How artificial intelligence’s national-origin labels shape credibility in politicized science communication. _Public Understanding of Science._ https://journals.sagepub.com/eprint/PJKCFRDFKCWHANT2EMYD/full
+
+76. Liu, Z., Ni,Y., & **Mou, Y.*** (Accepted). Experiencing Flooding Through My Own Eyes: The Use of Face-Swapping Technology in Shaping Causal Attributions and Climate Change Beliefs. Emerging Media: Technology, Industry and Society. 
+
+75. Chen, J., Dai, F., & **Mou, Y.*** (2026 Online First). AI Claims Authority: How Source and Corrective Strategy Shape Perceived Credibility in Combating Misinformation. Journal of Broadcasting & Electronic Media. https://www.tandfonline.com/eprint/C9IKKTH4TUHPIRJTVAZV/full?target=10.1080/08838151.2026.2674221 
+
+74. **牟怡**,马文斌. “AI教我如何做人”:人机共生中的社会化重构 [J]. 福建师范大学学报(哲学社会科学版), 2026, (02): 134-144+171.
+
+73. 潘舒怡、**牟怡**（2026）AI『崽崽』與『捏人』實踐：聊天機器人用戶的情動勞動。《傳播與社會學刊》第77期，83-107.
+
+72. **Mou, Y.**, Ye, X., & Ma, W. (2026). Building and Repairing Trust in Chatbots: The Interplay Between Social Role and Performance during Interactions. Behavioral Sciences. https://www.mdpi.com/2076-328X/16/1/118
+
 71.Chen, J., & **Mou, Y**. (2025 Online First). Trusting Dating Algorithms in Love and Politics: Algorithmic Belief, Political Partner Vetting, Dating Motivation Types and Emotional Experience. Journal of Information Technology & Politics https://www.tandfonline.com/doi/full/10.1080/19331681.2025.2592126 
 
 70.王豪、胡翼青、**牟怡**、孙玮、甘莅豪.连线大脑将如何重塑人类交往方式？（学术对谈）[J].现代出版,2025,(09):54-71. DOI:CNKI:SUN:DXCB.0.2025-09-005.
