@@ -8,42 +8,42 @@ author_profile: true
 
 **Textbooks**
 
-3. 牟怡、张连珊（2027）人机传播导论。上海：上海交通大学出版社，2027年1月。ISBN: 978-7-313-35356-6
+牟怡、张连珊（2027）人机传播导论。上海：上海交通大学出版社，2027年1月。ISBN: 978-7-313-35356-6
 	*上海交通大学出版社教材出版基金（2026年度）资助项目
 	*数字版教材系上海交通大学出版社教材出版基金（2026年度）优秀项目
 
-2. 曾军（主编）牟怡、潘斌、尹裴（副主编）（2026）新一代人工智能通识（人文社科）。北京：高等教育出版社，2026年7月。ISBN: 978-7-04-067714-0
+曾军（主编）牟怡、潘斌、尹裴（副主编）（2026）新一代人工智能通识（人文社科）。北京：高等教育出版社，2026年7月。ISBN: 978-7-04-067714-0
 
-1. 牟怡（2022）机器与传播：从计算机中介传播到人机传播。上海：上海交通大学出版社，2022年3月。ISBN: 978-7-313-26534-0
+牟怡（2022）机器与传播：从计算机中介传播到人机传播。上海：上海交通大学出版社，2022年3月。ISBN: 978-7-313-26534-0
 	*上海交通大学出版社教材出版基金（2022年度）资助项目
     *上海交通大学第三届研究生优秀教材二等奖
 
 **Monographies**
 
-2. 牟怡（2024）传播的跃迁：人工智能如何革新人类的交流。北京：清华大学出版社，2024年9月。ISBN: 978-7-302-67150-3
+牟怡（2024）传播的跃迁：人工智能如何革新人类的交流。北京：清华大学出版社，2024年9月。ISBN: 978-7-302-67150-3
 
-1.	牟怡 (2017) 传播的进化：人工智能将如何重塑人类的交流。北京：清华大学出版社。ISBN:   978-7-302-46362-7
-*第四届“全国新闻学青年学者优秀学术成果”专著奖
-*2017年清华大学出版社最佳学科融合图书奖
-*繁体版《AI傳播進化：人工智慧重塑人類的交流》于2020年1月由台湾清文华泉事业有限公司出版
+牟怡 (2017) 传播的进化：人工智能将如何重塑人类的交流。北京：清华大学出版社。ISBN:   978-7-302-46362-7
+    *第四届“全国新闻学青年学者优秀学术成果”专著奖
+    *2017年清华大学出版社最佳学科融合图书奖
+    *繁体版《AI傳播進化：人工智慧重塑人類的交流》于2020年1月由台湾清文华泉事业有限公司出版
 
 **Edited Books**
 
-4. 王韬、蒋平、牟怡（主编）（2022）健康科普游戏概论：医学传播与网络游戏的融合创新。上海：上海科学技术文献出版社，2022年2月。ISBN: 978-7-5439-8505-6
+王韬、蒋平、牟怡（主编）（2022）健康科普游戏概论：医学传播与网络游戏的融合创新。上海：上海科学技术文献出版社，2022年2月。ISBN: 978-7-5439-8505-6
    
-3. Wang, T., Xu, Z., & Mou, Y. (Eds.) (2020). Medical Communication: From Theoretical Model to Practical Exploration. World Century: Singapore. ISBN: 978-1-945-55209-0
+Wang, T., Xu, Z., & Mou, Y. (Eds.) (2020). Medical Communication: From Theoretical Model to Practical Exploration. World Century: Singapore. ISBN: 978-1-945-55209-0
 
-2. 王韬、牟怡、徐仲卿（2019）医学传播学：从理论模型到实践探索。上海：上海科技教育出版社。ISBN：978-7-5428-7006-3
+王韬、牟怡、徐仲卿（2019）医学传播学：从理论模型到实践探索。上海：上海科技教育出版社。ISBN：978-7-5428-7006-3
 	*2019年度国家出版基金项目
 
-1. 李本乾、牟怡（主编）（2017）未来媒体：机遇与挑战——第三届上海交通大学-ICA国际新媒体论坛精粹。上海：上海交通大学出版社。ISBN：978-7-3131-8160-2
+李本乾、牟怡（主编）（2017）未来媒体：机遇与挑战——第三届上海交通大学-ICA国际新媒体论坛精粹。上海：上海交通大学出版社。ISBN：978-7-3131-8160-2
 
 
 **Peer-reviewed Journal Articles**
 
-79. 牟怡、蓝剑锋、邓凯鑫（2026）制造理想他者：AI陪伴应用的媒介多重性与平台可供性研究。《新闻爱好者》2026年第11期，25-31页。
+79.牟怡、蓝剑锋、邓凯鑫（2026）制造理想他者：AI陪伴应用的媒介多重性与平台可供性研究。《新闻爱好者》2026年第11期，25-31页。
 	
-78. Ni, Y., & Mou, Y.* (2026 Online First). Algorithmic Stratification in Social Media Narrative Framing: An Agent-based Testing of Sex and Educational Disparities in Career Information Access. Humanities and Social Sciences Communications. https://doi.org/10.1057/s41599-026-09142-3 
+78.Ni, Y., & Mou, Y.* (2026 Online First). Algorithmic Stratification in Social Media Narrative Framing: An Agent-based Testing of Sex and Educational Disparities in Career Information Access. Humanities and Social Sciences Communications. https://doi.org/10.1057/s41599-026-09142-3 
 
 77.Chen, J., Zeng, W., & **Mou, Y.*** (2026 Online First). Apolitical referee or geopolitical actor? How artificial intelligence’s national-origin labels shape credibility in politicized science communication. _Public Understanding of Science._ https://journals.sagepub.com/eprint/PJKCFRDFKCWHANT2EMYD/full
 
